@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JKR Premium Player – Live-TV, Filme und Serien auf Fire TV, LG, iPhone, Mac und Windows</title>
-<meta name="description" content="JKR Premium Player – Medienplayer für deine eigenen Playlists auf Fire TV, Android TV, LG, Samsung, iPhone, Apple TV, Mac und Windows.">
-<meta name="theme-color" content="#0a0c11">
+<title>Ayel Player – Live-TV, Filme und Serien auf Fire TV, Apple TV, LG, Mac und Windows</title>
+<meta name="description" content="Ayel Player – Medienplayer für deine eigenen Playlists auf Fire TV, Android TV, LG, Samsung, iPhone, Apple TV, Mac und Windows.">
+<meta name="theme-color" content="#070e1d">
 <link rel="canonical" href="https://jkr-player.github.io/">
 <link rel="icon" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="JKR Premium Player">
-<meta property="og:title" content="JKR Premium Player – flüssig, stabil, schnell">
+<meta property="og:site_name" content="Ayel Player">
+<meta property="og:title" content="Ayel Player – flüssig, stabil, schnell">
 <meta property="og:description" content="Der Player für deine eigenen Playlists: Live-TV, Filme und Serien. 7 Tage gratis testen, danach einmal 10 €. Kein Abo.">
 <meta property="og:url" content="https://jkr-player.github.io/">
 <meta property="og:image" content="https://jkr-player.github.io/img/home.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --bg: #0a0c11; --card: #14171e; --line: #252933; --text: #eceef2; --muted: #a2a8b4; --cream: #f2e8d1; --gold: #d9b873; --grad: linear-gradient(135deg, #f6e3b0, #d9b873 55%, #b08a42); }
+  :root { --bg: #070e1d; --card: #0f1b35; --line: #22335a; --text: #eceef2; --muted: #a5b0c8; --cream: #ffb65c; --gold: #ff9a4a; --grad: linear-gradient(135deg, #ffd874, #ff9a4a 55%, #ff7138); }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 76px; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; overflow-x: hidden; }
@@ -26,7 +26,7 @@
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
   .gold { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-  nav { position: sticky; top: 0; z-index: 10; background: rgba(10, 12, 17, .82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(7, 14, 29, .82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; align-items: center; gap: 22px; height: 64px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; letter-spacing: .3px; white-space: nowrap; }
   .brand img { width: 38px; height: 38px; }
@@ -42,7 +42,7 @@
 
   .hero { position: relative; padding: 70px 0 40px; }
   .hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; filter: blur(110px); z-index: -1; }
-  .hero::before { width: 520px; height: 520px; background: rgba(217, 184, 115, .20); top: -160px; right: -120px; }
+  .hero::before { width: 520px; height: 520px; background: rgba(255, 154, 74, .20); top: -160px; right: -120px; }
   .hero::after { width: 420px; height: 420px; background: rgba(70, 110, 200, .14); bottom: -120px; left: -160px; }
   .hero .wrap > *, .split > * { min-width: 0; }
   .hero .wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
@@ -59,10 +59,10 @@
   .fine { color: var(--muted); font-size: 14px; margin: 16px 0 0; }
 
   .stage { position: relative; padding-bottom: 26px; }
-  .tv { border: 10px solid #1b1e26; border-radius: 16px; box-shadow: 0 40px 90px rgba(0, 0, 0, .6), 0 0 0 1px #2c313c; overflow: hidden; background: #000; }
+  .tv { border: 10px solid #14233f; border-radius: 16px; box-shadow: 0 40px 90px rgba(0, 0, 0, .6), 0 0 0 1px #2a3d68; overflow: hidden; background: #000; }
   .tv img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-  .foot { width: 34%; height: 10px; margin: 0 auto; background: #1b1e26; border-radius: 0 0 10px 10px; }
-  .phone { border: 7px solid #1b1e26; border-radius: 26px; overflow: hidden; background: #000; box-shadow: 0 30px 70px rgba(0, 0, 0, .65), 0 0 0 1px #2c313c; }
+  .foot { width: 34%; height: 10px; margin: 0 auto; background: #14233f; border-radius: 0 0 10px 10px; }
+  .phone { border: 7px solid #14233f; border-radius: 26px; overflow: hidden; background: #000; box-shadow: 0 30px 70px rgba(0, 0, 0, .65), 0 0 0 1px #2a3d68; }
   .stage .phone { position: absolute; width: 24%; right: -2%; bottom: 0; }
 
   .devices { padding: 26px 0 10px; text-align: center; }
@@ -90,19 +90,19 @@
 
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; transition: border-color .2s ease, transform .2s ease; }
-  .grid .card:hover { border-color: rgba(217, 184, 115, .45); transform: translateY(-2px); }
+  .grid .card:hover { border-color: rgba(255, 154, 74, .45); transform: translateY(-2px); }
   .card h3 { margin: 0 0 6px; font-size: 19px; }
   .card .who { color: var(--muted); font-size: 15px; margin: 0 0 10px; }
   .card ol { margin: 0; padding-left: 20px; }
   .card li { margin: 4px 0; }
-  .ico { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: rgba(217, 184, 115, .12); border: 1px solid rgba(217, 184, 115, .25); font-size: 19px; margin-bottom: 12px; color: var(--gold); }
+  .ico { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: rgba(255, 154, 74, .12); border: 1px solid rgba(255, 154, 74, .25); font-size: 19px; margin-bottom: 12px; color: var(--gold); }
   .ico svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-left: 6px; vertical-align: middle; }
   .ok { background: #1f3a2a; color: #8fd6a6; }
-  .soon { background: #3a321f; color: var(--gold); }
+  .soon { background: #3d2c1c; color: var(--gold); }
   .code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 22px; font-weight: 700; color: var(--cream); letter-spacing: 2px; }
 
-  .price { max-width: 720px; margin: 0 auto; background: linear-gradient(180deg, rgba(217, 184, 115, .10), rgba(217, 184, 115, .02)); border: 1px solid rgba(217, 184, 115, .35); border-radius: 24px; padding: 36px 28px; text-align: center; }
+  .price { max-width: 720px; margin: 0 auto; background: linear-gradient(180deg, rgba(255, 154, 74, .10), rgba(255, 154, 74, .02)); border: 1px solid rgba(255, 154, 74, .35); border-radius: 24px; padding: 36px 28px; text-align: center; }
   .price .big { font-size: clamp(64px, 10vw, 104px); font-weight: 800; line-height: 1; letter-spacing: -3px; margin: 6px 0 4px; }
   .price .unit { color: var(--muted); margin: 0 0 20px; }
   .ticks { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
@@ -120,7 +120,7 @@
   summary::-webkit-details-marker { display: none; }
   summary::after { content: ""; flex: none; width: 9px; height: 9px; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(45deg); transition: transform .2s ease; margin-right: 4px; }
   details[open] summary::after { transform: rotate(-135deg); }
-  details[open] { border-color: rgba(217, 184, 115, .35); }
+  details[open] { border-color: rgba(255, 154, 74, .35); }
   details p { color: var(--muted); margin: 8px 0 2px; }
   .note { max-width: 820px; margin: 48px auto 0; border-left: 3px solid var(--gold); padding: 6px 14px; color: var(--muted); font-size: 15px; }
   footer { margin-top: 64px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding: 34px 0 40px; }
@@ -155,7 +155,7 @@
 <body>
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="logo.png" alt=""><span>JKR<small>Premium Player</small></span></a>
+    <a class="brand" href="#top"><img src="logo.png" alt=""><span>Ayel<small>Player</small></span></a>
     <div class="links">
       <a href="#funktionen" data-k="navFeat"></a>
       <a href="#preis" data-k="navPrice"></a>
@@ -181,9 +181,9 @@
       <p class="fine" data-k="heroFine"></p>
     </div>
     <div class="stage">
-      <div class="tv"><img src="img/home.jpg" width="1280" height="720" alt="JKR Premium Player"></div>
+      <div class="tv"><img src="img/home.jpg" width="1280" height="720" alt="Ayel Player"></div>
       <div class="foot"></div>
-      <div class="phone"><img src="img/phone.jpg" width="600" height="1169" alt=""></div>
+      <div class="phone"><img src="img/phone.jpg" width="600" height="1040" alt=""></div>
     </div>
   </div>
 </header>
@@ -318,13 +318,13 @@
         <h3>Mac <span class="badge ok" data-k="available"></span></h3>
         <p class="who" data-k="macWho"></p>
         <p data-k="macText"></p>
-        <a class="btn small" href="https://github.com/Baro86/jkr-premium-player/releases/download/mac-v1.2.12/JKR-Player-Mac-1.2.12.dmg" data-k="macBtn"></a>
+        <a class="btn small" href="https://github.com/Baro86/jkr-premium-player/releases/download/mac-v1.3.0/Ayel-Player-Mac-1.3.0.dmg" data-k="macBtn"></a>
       </div>
       <div class="card">
         <h3>Windows <span class="badge soon" data-k="beta"></span></h3>
         <p class="who" data-k="winWho"></p>
         <p data-k="winText"></p>
-        <a class="btn small" href="https://github.com/Baro86/jkr-premium-player/releases/download/win-v1.1.8-test/JKR-Premium-Player-Setup-1.1.8.exe" data-k="winBtn"></a>
+        <a class="btn small" href="https://github.com/Baro86/jkr-premium-player/releases/download/win-v1.2.0-test/Ayel-Player-Setup-1.2.0.exe" data-k="winBtn"></a>
       </div>
     </div>
   </section>
@@ -361,7 +361,7 @@
   <div class="wrap">
     <div class="fcols">
       <div>
-        <a class="brand" href="#top"><img src="logo.png" alt=""><span>JKR<small>Premium Player</small></span></a>
+        <a class="brand" href="#top"><img src="logo.png" alt=""><span>Ayel<small>Player</small></span></a>
         <p data-k="footText"></p>
       </div>
       <div>
@@ -378,7 +378,7 @@
         <a href="datenschutz.html" data-k="privacy"></a>
       </div>
     </div>
-    <p class="legal">© 2026 JKR Premium Player</p>
+    <p class="legal">© 2026 Ayel Player · früher / formerly / eski adı: JKR Premium Player</p>
   </div>
 </footer>
 <script>
@@ -405,18 +405,18 @@ const T = {
     android2: "In den Einstellungen unter Apps → Sicherheit „Unbekannte Quellen“ für Downloader erlauben.",
     apk: "Oder APK direkt laden",
     lgWho: "LG Fernseher mit webOS (ab 2022)",
-    lgText: "Die App ist bei LG eingereicht und erscheint nach der Prüfung im LG Content Store unter „JKR Premium Player“.",
+    lgText: "Die App ist bei LG eingereicht und erscheint nach der Prüfung im LG Content Store unter „Ayel Player“.",
     samsungWho: "Alle Samsung-Fernseher mit HDMI-Anschluss",
-    samsungText: "Samsung lässt Player-Apps nicht in seinen Store. Mit einem Fire TV Stick am HDMI-Anschluss läuft JKR Premium Player auch auf deinem Samsung-Fernseher – siehe Amazon Fire TV oben.",
+    samsungText: "Samsung lässt Player-Apps nicht in seinen Store. Mit einem Fire TV Stick am HDMI-Anschluss läuft Ayel Player auch auf deinem Samsung-Fernseher – siehe Amazon Fire TV oben.",
     appleWho: "iPhone, iPad",
-    appleText: "Die App ist bei Apple eingereicht und erscheint nach der Prüfung im App Store unter „JKR Premium Player“.",
+    appleText: "Die App ist bei Apple eingereicht und erscheint nach der Prüfung im App Store unter „Ayel Player“.",
     atvWho: "Apple TV HD, Apple TV 4K",
     atv1: "Auf dem Apple TV den App Store öffnen.",
-    atv2: "Auf „Suchen“ gehen und „JKR Premium Player“ eingeben.",
-    atv3: "Laden – fertig. Auf dem Startbildschirm heißt die App „JKR Player“.",
+    atv2: "Auf „Suchen“ gehen und „Ayel Player“ eingeben (bis Apple den neuen Namen freigibt: „JKR Premium Player“).",
+    atv3: "Laden – fertig.",
     atvBtn: "Im App Store ansehen",
     macWho: "Mac mit macOS 14 oder neuer",
-    macText: "Datei laden, öffnen und JKR Player in den Ordner „Programme“ ziehen. Von Apple geprüft.",
+    macText: "Datei laden, öffnen und Ayel Player in den Ordner „Programme“ ziehen. Von Apple geprüft.",
     macBtn: "Für Mac herunterladen",
     beta: "Testversion",
     winWho: "Windows 10 oder 11 (64 Bit)",
@@ -437,7 +437,7 @@ const T = {
     a5: "Die Freischaltung gilt pro Gerät. Schreib uns mit dem Geräte-Code (Einstellungen → Lizenz), wenn es Probleme gibt.",
     q6: "Gibt es Sender oder Filme in der App?",
     a6: "Nein. Die App ist nur ein Player. Die Inhalte kommen von deinem eigenen Anbieter.",
-    disclaimer: "JKR Premium Player ist ein allgemeiner Medienplayer und enthält keine Inhalte. Es werden keine Sender, Filme, Serien oder Playlists mitgeliefert, verkauft oder vermittelt. Nutze nur Inhalte, zu deren Nutzung du berechtigt bist.",
+    disclaimer: "Ayel Player ist ein allgemeiner Medienplayer und enthält keine Inhalte. Es werden keine Sender, Filme, Serien oder Playlists mitgeliefert, verkauft oder vermittelt. Nutze nur Inhalte, zu deren Nutzung du berechtigt bist.",
     contact: "Kontakt", privacy: "Datenschutz", imprint: "Impressum", footNav: "Seite", footText: "Der Player für deine eigenen Playlists. Sender und Inhalte sind nicht enthalten.",
     f1v: "7 Tage", f1l: "gratis testen", f2l: "einmalig, kein Abo", f3l: "Geräte-Plattformen", f4l: "Sprachen"
   },
@@ -463,18 +463,18 @@ const T = {
     android2: "In Settings → Apps → Security, allow “Unknown sources” for Downloader.",
     apk: "Or download the APK directly",
     lgWho: "LG TVs with webOS (2022 and later)",
-    lgText: "The app has been submitted to LG and will appear in the LG Content Store as “JKR Premium Player” after review.",
+    lgText: "The app has been submitted to LG and will appear in the LG Content Store as “Ayel Player” after review.",
     samsungWho: "All Samsung TVs with an HDMI port",
-    samsungText: "Samsung does not allow player apps in its store. With a Fire TV Stick in the HDMI port, JKR Premium Player runs on your Samsung TV too – see Amazon Fire TV above.",
+    samsungText: "Samsung does not allow player apps in its store. With a Fire TV Stick in the HDMI port, Ayel Player runs on your Samsung TV too – see Amazon Fire TV above.",
     appleWho: "iPhone, iPad",
-    appleText: "The app has been submitted to Apple and will appear in the App Store as “JKR Premium Player” after review.",
+    appleText: "The app has been submitted to Apple and will appear in the App Store as “Ayel Player” after review.",
     atvWho: "Apple TV HD, Apple TV 4K",
     atv1: "Open the App Store on your Apple TV.",
-    atv2: "Go to “Search” and enter “JKR Premium Player”.",
-    atv3: "Download – done. On the home screen the app is called “JKR Player”.",
+    atv2: "Go to “Search” and enter “Ayel Player” (until Apple approves the new name: “JKR Premium Player”).",
+    atv3: "Download – done.",
     atvBtn: "View in the App Store",
     macWho: "Mac with macOS 14 or later",
-    macText: "Download the file, open it and drag JKR Player into the Applications folder. Checked by Apple.",
+    macText: "Download the file, open it and drag Ayel Player into the Applications folder. Checked by Apple.",
     macBtn: "Download for Mac",
     beta: "Test version",
     winWho: "Windows 10 or 11 (64-bit)",
@@ -495,7 +495,7 @@ const T = {
     a5: "The unlock applies per device. Write to us with your device code (Settings → Licence) if there are problems.",
     q6: "Are there channels or movies in the app?",
     a6: "No. The app is only a player. The content comes from your own provider.",
-    disclaimer: "JKR Premium Player is a general media player and contains no content. No channels, movies, series or playlists are included, sold or arranged. Only use content you are entitled to use.",
+    disclaimer: "Ayel Player is a general media player and contains no content. No channels, movies, series or playlists are included, sold or arranged. Only use content you are entitled to use.",
     contact: "Contact", privacy: "Privacy policy (German)", imprint: "Legal notice (German)", footNav: "Page", footText: "The player for your own playlists. Channels and content are not included.",
     f1v: "7 days", f1l: "free trial", f2l: "one-time, no subscription", f3l: "device platforms", f4l: "languages"
   },
@@ -521,18 +521,18 @@ const T = {
     android2: "Ayarlar → Uygulamalar → Güvenlik'te Downloader için “Bilinmeyen kaynaklar”a izin ver.",
     apk: "Veya APK'yı doğrudan indir",
     lgWho: "webOS'lu LG televizyonlar (2022 ve sonrası)",
-    lgText: "Uygulama LG'ye gönderildi ve incelemeden sonra LG Content Store'da “JKR Premium Player” adıyla yer alacak.",
+    lgText: "Uygulama LG'ye gönderildi ve incelemeden sonra LG Content Store'da “Ayel Player” adıyla yer alacak.",
     samsungWho: "HDMI girişi olan tüm Samsung televizyonlar",
-    samsungText: "Samsung, oynatıcı uygulamalarını mağazasına almıyor. HDMI girişine takılan bir Fire TV Stick ile JKR Premium Player Samsung televizyonunda da çalışır – yukarıdaki Amazon Fire TV bölümüne bak.",
+    samsungText: "Samsung, oynatıcı uygulamalarını mağazasına almıyor. HDMI girişine takılan bir Fire TV Stick ile Ayel Player Samsung televizyonunda da çalışır – yukarıdaki Amazon Fire TV bölümüne bak.",
     appleWho: "iPhone, iPad",
-    appleText: "Uygulama Apple'a gönderildi ve incelemeden sonra App Store'da “JKR Premium Player” adıyla yer alacak.",
+    appleText: "Uygulama Apple'a gönderildi ve incelemeden sonra App Store'da “Ayel Player” adıyla yer alacak.",
     atvWho: "Apple TV HD, Apple TV 4K",
     atv1: "Apple TV'de App Store'u aç.",
-    atv2: "“Ara” bölümüne git ve “JKR Premium Player” yaz.",
-    atv3: "İndir – hazır. Ana ekranda uygulamanın adı “JKR Player”.",
+    atv2: "“Ara” bölümüne git ve “Ayel Player” yaz (Apple yeni adı onaylayana kadar: “JKR Premium Player”).",
+    atv3: "İndir – hazır.",
     atvBtn: "App Store'da görüntüle",
     macWho: "macOS 14 veya üzeri Mac",
-    macText: "Dosyayı indir, aç ve JKR Player'ı “Uygulamalar” klasörüne sürükle. Apple tarafından kontrol edildi.",
+    macText: "Dosyayı indir, aç ve Ayel Player'ı “Uygulamalar” klasörüne sürükle. Apple tarafından kontrol edildi.",
     macBtn: "Mac için indir",
     beta: "Test sürümü",
     winWho: "Windows 10 veya 11 (64 bit)",
@@ -553,7 +553,7 @@ const T = {
     a5: "Kilit açma cihaz başına geçerlidir. Sorun olursa cihaz kodunla (Ayarlar → Lisans) bize yaz.",
     q6: "Uygulamada kanal veya film var mı?",
     a6: "Hayır. Uygulama sadece bir oynatıcıdır. İçerikler kendi sağlayıcından gelir.",
-    disclaimer: "JKR Premium Player genel bir medya oynatıcıdır ve içerik barındırmaz. Kanal, film, dizi veya oynatma listesi sunulmaz, satılmaz veya aracılık edilmez. Yalnızca kullanma hakkına sahip olduğun içerikleri kullan.",
+    disclaimer: "Ayel Player genel bir medya oynatıcıdır ve içerik barındırmaz. Kanal, film, dizi veya oynatma listesi sunulmaz, satılmaz veya aracılık edilmez. Yalnızca kullanma hakkına sahip olduğun içerikleri kullan.",
     contact: "İletişim", privacy: "Gizlilik (Almanca)", imprint: "Künye (Almanca)", footNav: "Sayfa", footText: "Kendi oynatma listelerin için oynatıcı. Kanal ve içerik dahil değildir.",
     f1v: "7 gün", f1l: "ücretsiz dene", f2l: "tek seferlik, abonelik yok", f3l: "cihaz platformu", f4l: "dil"
   }
@@ -563,7 +563,7 @@ const N = {
   de: {
     navFeat: "Funktionen", navPrice: "Preis", navGet: "Download", navHelp: "Hilfe",
     heroTag: "7 Tage gratis testen",
-    h1a: "JKR Player.", h1b: "Flüssig, stabil, schnell.",
+    h1a: "Ayel Player.", h1b: "Flüssig, stabil, schnell.",
     cta1: "Download", cta2: "Funktionen ansehen",
     heroFine: "Danach einmal 10 €. Kein Abo.",
     devTitle: "Läuft auf deinen Geräten",
@@ -581,7 +581,7 @@ const N = {
   en: {
     navFeat: "Features", navPrice: "Price", navGet: "Download", navHelp: "Help",
     heroTag: "Try it free for 7 days",
-    h1a: "JKR Player.", h1b: "Smooth, stable, fast.",
+    h1a: "Ayel Player.", h1b: "Smooth, stable, fast.",
     cta1: "Download", cta2: "See the features",
     heroFine: "Then 10 € once. No subscription.",
     devTitle: "Runs on your devices",
@@ -599,7 +599,7 @@ const N = {
   tr: {
     navFeat: "Özellikler", navPrice: "Fiyat", navGet: "İndir", navHelp: "Yardım",
     heroTag: "7 gün ücretsiz dene",
-    h1a: "JKR Player.", h1b: "Akıcı, sağlam, hızlı.",
+    h1a: "Ayel Player.", h1b: "Akıcı, sağlam, hızlı.",
     cta1: "İndir", cta2: "Özellikleri gör",
     heroFine: "Sonrasında tek seferlik 10 €. Abonelik yok.",
     devTitle: "Cihazlarında çalışır",
